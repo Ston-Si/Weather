@@ -4072,10 +4072,10 @@
 "population": 7850
 },
 {
-"code": "20096009",
-"nom": "RESTONICA_SAPC",
-"lat": 42.229667,
-"lon": 9.031333,
+"code": "20341400",
+"nom": "MANICCIA-NIVOSE",
+"lat": 42.208333,
+"lon": 9.0485,
 "ville": "Corte",
 "population": 7819
 },
@@ -14278,14 +14278,6 @@
 "lon": 6.725167,
 "ville": "La Condamine-Châtelard",
 "population": 154
-},
-{
-"code": "20341400",
-"nom": "MANICCIA-NIVOSE",
-"lat": 42.208333,
-"lon": 9.0485,
-"ville": "Guagno",
-"population": 145
 },
 {
 "code": "20264002",
