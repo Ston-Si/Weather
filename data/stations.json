@@ -11504,10 +11504,10 @@
 "population": 1245
 },
 {
-"code": "38191002",
-"nom": "ALPE-D'HUEZ",
-"lat": 45.087833,
-"lon": 6.085667,
+"code": "38191400",
+"nom": "L Alpe d Huez (SATA)",
+"lat": 45.097667,
+"lon": 6.072833,
 "ville": "Huez",
 "population": 1244
 },
@@ -13064,10 +13064,10 @@
 "population": 689
 },
 {
-"code": "73290002",
-"nom": "TERMIGNON-CLIM",
-"lat": 45.274833,
-"lon": 6.8145,
+"code": "73206400",
+"nom": "Pralognan",
+"lat": 45.381667,
+"lon": 6.72,
 "ville": "Pralognan-la-Vanoise",
 "population": 689
 },
@@ -14208,6 +14208,14 @@
 "population": 261
 },
 {
+"code": "38191002",
+"nom": "ALPE-D'HUEZ",
+"lat": 45.087833,
+"lon": 6.085667,
+"ville": "Le Freney-d'Oisans",
+"population": 260
+},
+{
 "code": "12039001",
 "nom": "BRUSQUE_SAPC",
 "lat": 43.7495,
@@ -14702,6 +14710,18 @@
 "nom": "Les Menuires",
 "lat": 45.323333,
 "lon": 6.541667
+},
+{
+"code": "73257405",
+"nom": "VAL THORENS",
+"lat": 45.2945,
+"lon": 6.5825
+},
+{
+"code": "73290002",
+"nom": "TERMIGNON-CLIM",
+"lat": 45.274833,
+"lon": 6.8145
 },
 {
 "code": "73296005",
