@@ -9168,8 +9168,8 @@
 "population": 2296
 },
 {
-"code": "05026400",
-"nom": "CEILLAC_NIVO",
+"code": "05026001",
+"nom": "CEILLAC",
 "lat": 44.671167,
 "lon": 6.776167,
 "ville": "Guillestre",
@@ -10848,6 +10848,14 @@
 "population": 1498
 },
 {
+"code": "05133400",
+"nom": "SERRE CHE-CHANTEMERLE_NIVO",
+"lat": 44.9245,
+"lon": 6.571333,
+"ville": "Saint-Chaffrey",
+"population": 1494
+},
+{
 "code": "43071001",
 "nom": "CHOMELIX",
 "lat": 45.2575,
@@ -12080,10 +12088,10 @@
 "population": 1032
 },
 {
-"code": "64330400",
-"nom": "SOUM COUY-NIVOSE",
-"lat": 42.961667,
-"lon": -0.721333,
+"code": "64040400",
+"nom": "ARETTE LA-PIERRE-SAINT-MARTIN",
+"lat": 42.9785,
+"lon": -0.748167,
 "ville": "Arette",
 "population": 1032
 },
@@ -14048,6 +14056,14 @@
 "population": 330
 },
 {
+"code": "64330400",
+"nom": "SOUM COUY-NIVOSE",
+"lat": 42.961667,
+"lon": -0.721333,
+"ville": "Osse-en-Aspe",
+"population": 330
+},
+{
 "code": "38342001",
 "nom": "ROISSARD",
 "lat": 44.882167,
@@ -14302,14 +14318,6 @@
 "lon": 3.3035,
 "ville": "Hures-la-Parade",
 "population": 242
-},
-{
-"code": "65018001",
-"nom": "ARBEOST_SAPC",
-"lat": 42.9885,
-"lon": -0.2785,
-"ville": "Béost",
-"population": 231
 },
 {
 "code": "48130002",
@@ -14592,6 +14600,12 @@
 "population": 43
 },
 {
+"code": "05026400",
+"nom": "CEILLAC_NIVO",
+"lat": 44.671167,
+"lon": 6.776167
+},
+{
 "code": "05063402",
 "nom": "LA MEIJE-NIVOSE",
 "lat": 45.012333,
@@ -14602,6 +14616,12 @@
 "nom": "COL AGNEL-NIVOSE",
 "lat": 44.688667,
 "lon": 6.976167
+},
+{
+"code": "05079400",
+"nom": "SERRE CHE-LE MONETIER_NIVO",
+"lat": 44.949833,
+"lon": 6.501
 },
 {
 "code": "05079402",
