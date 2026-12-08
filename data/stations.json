@@ -14008,10 +14008,10 @@
 "population": 341
 },
 {
-"code": "05007003",
-"nom": "ARVIEUX",
-"lat": 44.796,
-"lon": 6.728,
+"code": "05007001",
+"nom": "ARVIEUX LA CHALP",
+"lat": 44.781167,
+"lon": 6.736667,
 "ville": "Arvieux",
 "population": 340
 },
@@ -14598,6 +14598,12 @@
 "lon": 4.049333,
 "ville": "Loubaresse",
 "population": 43
+},
+{
+"code": "05007003",
+"nom": "ARVIEUX",
+"lat": 44.796,
+"lon": 6.728
 },
 {
 "code": "05026400",
