@@ -4600,10 +4600,10 @@
 "population": 6659
 },
 {
-"code": "74045001",
-"nom": "LE BOUCHET_SAPC",
-"lat": 45.7995,
-"lon": 6.367667,
+"code": "74280001",
+"nom": "THONES",
+"lat": 45.877833,
+"lon": 6.323,
 "ville": "Thônes",
 "population": 6654
 },
@@ -8192,10 +8192,10 @@
 "population": 2896
 },
 {
-"code": "74236002",
-"nom": "MONT ARBOIS",
+"code": "74173001",
+"nom": "MEGEVE",
 "lat": 45.855333,
-"lon": 6.669,
+"lon": 6.608167,
 "ville": "Megève",
 "population": 2893
 },
@@ -11144,6 +11144,14 @@
 "population": 1384
 },
 {
+"code": "74045001",
+"nom": "LE BOUCHET_SAPC",
+"lat": 45.7995,
+"lon": 6.367667,
+"ville": "Val de Chaise",
+"population": 1384
+},
+{
 "code": "03114001",
 "nom": "FERTE-HAUTERIVE",
 "lat": 46.376833,
@@ -12728,14 +12736,6 @@
 "population": 801
 },
 {
-"code": "73132003",
-"nom": "COL-DES-SAISIES",
-"lat": 45.755,
-"lon": 6.535333,
-"ville": "Flumet",
-"population": 799
-},
-{
 "code": "21561003",
 "nom": "ST-MARTIN-DU-M",
 "lat": 47.4005,
@@ -13030,6 +13030,14 @@
 "lon": 7.1335,
 "ville": "Clans",
 "population": 703
+},
+{
+"code": "73132003",
+"nom": "COL-DES-SAISIES",
+"lat": 45.755,
+"lon": 6.535333,
+"ville": "Villard-sur-Doron",
+"population": 702
 },
 {
 "code": "04184001",
@@ -13968,6 +13976,14 @@
 "population": 358
 },
 {
+"code": "38527400",
+"nom": "VAUJANY-NIVO",
+"lat": 45.158833,
+"lon": 6.097667,
+"ville": "Vaujany",
+"population": 357
+},
+{
 "code": "38186001",
 "nom": "GRESSE",
 "lat": 44.899833,
@@ -14320,6 +14336,14 @@
 "population": 242
 },
 {
+"code": "65018001",
+"nom": "ARBEOST_SAPC",
+"lat": 42.9885,
+"lon": -0.2785,
+"ville": "Béost",
+"population": 231
+},
+{
 "code": "48130002",
 "nom": "ROUSSES_SAPC",
 "lat": 44.206833,
@@ -14344,10 +14368,10 @@
 "population": 219
 },
 {
-"code": "38527001",
-"nom": "VAUJANY",
-"lat": 45.149167,
-"lon": 6.047167,
+"code": "38289401",
+"nom": "Olmet",
+"lat": 45.128167,
+"lon": 6.071667,
 "ville": "Oz",
 "population": 217
 },
@@ -14678,6 +14702,12 @@
 "lon": 5.8635
 },
 {
+"code": "38527001",
+"nom": "VAUJANY",
+"lat": 45.149167,
+"lon": 6.047167
+},
+{
 "code": "48061002",
 "nom": "FLORAC",
 "lat": 44.309,
@@ -14802,6 +14832,12 @@
 "nom": "AIGUILLES ROUGES-NIVOSE",
 "lat": 45.986333,
 "lon": 6.896833
+},
+{
+"code": "74236002",
+"nom": "MONT ARBOIS",
+"lat": 45.855333,
+"lon": 6.669
 },
 {
 "code": "75114007",
