@@ -14464,6 +14464,14 @@
 "population": 194
 },
 {
+"code": "38020400",
+"nom": "AURIS-EN-OISANS",
+"lat": 45.057167,
+"lon": 6.076333,
+"ville": "Auris",
+"population": 189
+},
+{
 "code": "66183001",
 "nom": "ST MARSAL",
 "lat": 42.539167,
@@ -14674,6 +14682,12 @@
 "lon": 7.133
 },
 {
+"code": "06073405",
+"nom": "ISOLA_NIVO",
+"lat": 44.1895,
+"lon": 7.149
+},
+{
 "code": "11202001",
 "nom": "LEUCATE",
 "lat": 42.917333,
@@ -14816,6 +14830,12 @@
 "nom": "FLAINE_SAPC",
 "lat": 46.002833,
 "lon": 6.697167
+},
+{
+"code": "74014400",
+"nom": "Flaine",
+"lat": 46.0035,
+"lon": 6.697333
 },
 {
 "code": "74056001",
