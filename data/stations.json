@@ -4680,6 +4680,14 @@
 "population": 6549
 },
 {
+"code": "47213001",
+"nom": "PRAYSSAS",
+"lat": 44.310833,
+"lon": 0.570667,
+"ville": "Sainte-Livrade-sur-Lot",
+"population": 6541
+},
+{
 "code": "69008001",
 "nom": "ANCY_SAPC",
 "lat": 45.843333,
@@ -7824,14 +7832,6 @@
 "population": 3100
 },
 {
-"code": "47213001",
-"nom": "PRAYSSAS",
-"lat": 44.292333,
-"lon": 0.5215,
-"ville": "Colayrac-Saint-Cirq",
-"population": 3095
-},
-{
 "code": "73191001",
 "nom": "NOVALAISE",
 "lat": 45.597333,
@@ -10078,6 +10078,14 @@
 "lon": -0.5435,
 "ville": "Arthez-de-Béarn",
 "population": 1837
+},
+{
+"code": "74136003",
+"nom": "GRAND BORNAND",
+"lat": 45.970333,
+"lon": 6.444667,
+"ville": "Glières-Val-de-Borne",
+"population": 1824
 },
 {
 "code": "58264001",
@@ -12704,6 +12712,14 @@
 "population": 813
 },
 {
+"code": "73054401",
+"nom": "Les Arcs",
+"lat": 45.573333,
+"lon": 6.826667,
+"ville": "Landry",
+"population": 813
+},
+{
 "code": "04006005",
 "nom": "ALLOS_SAPC",
 "lat": 44.2425,
@@ -13374,6 +13390,14 @@
 "lon": 9.134167,
 "ville": "Omessa",
 "population": 595
+},
+{
+"code": "73307400",
+"nom": "Valmeinier",
+"lat": 45.176,
+"lon": 6.493833,
+"ville": "Valmeinier",
+"population": 593
 },
 {
 "code": "07099001",
@@ -14176,10 +14200,10 @@
 "population": 298
 },
 {
-"code": "73040402",
-"nom": "BONNEVAL-NIVOSE",
-"lat": 45.351667,
-"lon": 7.051167,
+"code": "73047401",
+"nom": "Bonneval sur Arc",
+"lat": 45.373667,
+"lon": 7.057167,
 "ville": "Bonneval-sur-Arc",
 "population": 285
 },
@@ -14712,6 +14736,12 @@
 "lon": 6.038167
 },
 {
+"code": "38191408",
+"nom": "L Alpe d Huez 2350",
+"lat": 45.105,
+"lon": 6.0975
+},
+{
 "code": "38375402",
 "nom": "LES ECRINS-NIVOSE",
 "lat": 44.936833,
@@ -14752,6 +14782,12 @@
 "nom": "Bessans",
 "lat": 45.320667,
 "lon": 6.995333
+},
+{
+"code": "73040402",
+"nom": "BONNEVAL-NIVOSE",
+"lat": 45.351667,
+"lon": 7.051167
 },
 {
 "code": "73144404",
