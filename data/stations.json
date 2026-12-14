@@ -8624,6 +8624,14 @@
 "population": 2662
 },
 {
+"code": "74191406",
+"nom": "Avoriaz",
+"lat": 46.186167,
+"lon": 6.779833,
+"ville": "Morzine",
+"population": 2658
+},
+{
 "code": "36103001",
 "nom": "LUCAY-LE-MALE",
 "lat": 47.1305,
@@ -10398,6 +10406,14 @@
 "lon": -0.064333,
 "ville": "Pamproux",
 "population": 1686
+},
+{
+"code": "61124001",
+"nom": "COULONCHE  -LA-",
+"lat": 48.6445,
+"lon": -0.459167,
+"ville": "Les Monts d'Andaine",
+"population": 1684
 },
 {
 "code": "87032004",
@@ -12904,6 +12920,14 @@
 "population": 760
 },
 {
+"code": "73235400",
+"nom": "ST FRANCOIS LONG",
+"lat": 45.417833,
+"lon": 6.3635,
+"ville": "Épierre",
+"population": 757
+},
+{
 "code": "09301001",
 "nom": "SOULAN",
 "lat": 42.914667,
@@ -14672,6 +14696,12 @@
 "population": 43
 },
 {
+"code": "04006400",
+"nom": "LA FOUX D ALLOS_NIVO",
+"lat": 44.289833,
+"lon": 6.561667
+},
+{
 "code": "05007003",
 "nom": "ARVIEUX",
 "lat": 44.796,
@@ -14904,6 +14934,18 @@
 "nom": "AIGUILLES ROUGES-NIVOSE",
 "lat": 45.986333,
 "lon": 6.896833
+},
+{
+"code": "74056417",
+"nom": "LA FLEGERE",
+"lat": 45.9625,
+"lon": 6.889167
+},
+{
+"code": "74063405",
+"nom": "CHATEL NIVO",
+"lat": 46.225167,
+"lon": 6.797167
 },
 {
 "code": "74236002",
