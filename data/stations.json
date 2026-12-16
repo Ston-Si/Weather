@@ -9200,10 +9200,10 @@
 "population": 2290
 },
 {
-"code": "05110001",
-"nom": "PUY-ST-VINCENT",
-"lat": 44.828833,
-"lon": 6.492667,
+"code": "05110400",
+"nom": "PUY ST VINCENT_NIVO",
+"lat": 44.818,
+"lon": 6.485833,
 "ville": "L'Argentière-la-Bessée",
 "population": 2288
 },
@@ -13688,6 +13688,22 @@
 "population": 511
 },
 {
+"code": "05098402",
+"nom": "LES ORRES_NIVO",
+"lat": 44.481667,
+"lon": 6.562833,
+"ville": "Les Orres",
+"population": 510
+},
+{
+"code": "05110001",
+"nom": "PUY-ST-VINCENT",
+"lat": 44.828833,
+"lon": 6.492667,
+"ville": "Les Vigneaux",
+"population": 510
+},
+{
 "code": "07286002",
 "nom": "ST-PIERREVILLE",
 "lat": 44.814333,
@@ -13702,6 +13718,14 @@
 "lon": 9.172,
 "ville": "Pietralba",
 "population": 507
+},
+{
+"code": "73318400",
+"nom": "Le Corbier",
+"lat": 45.243333,
+"lon": 6.266667,
+"ville": "Jarrier",
+"population": 506
 },
 {
 "code": "89133001",
@@ -13782,14 +13806,6 @@
 "lon": 2.067833,
 "ville": "Parlan",
 "population": 475
-},
-{
-"code": "73242003",
-"nom": "ST JEAN D'ARVES_SAPC",
-"lat": 45.206833,
-"lon": 6.278833,
-"ville": "Fontcouverte-la-Toussuire",
-"population": 473
 },
 {
 "code": "20108002",
@@ -14262,6 +14278,14 @@
 "lon": 3.746833,
 "ville": "Saint-Privat-de-Vallongue",
 "population": 274
+},
+{
+"code": "73242003",
+"nom": "ST JEAN D'ARVES_SAPC",
+"lat": 45.206833,
+"lon": 6.278833,
+"ville": "Saint-Jean-d'Arves",
+"population": 273
 },
 {
 "code": "20047006",
