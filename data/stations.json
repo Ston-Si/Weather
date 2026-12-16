@@ -4072,10 +4072,10 @@
 "population": 7850
 },
 {
-"code": "20341400",
-"nom": "MANICCIA-NIVOSE",
-"lat": 42.208333,
-"lon": 9.0485,
+"code": "20096009",
+"nom": "RESTONICA_SAPC",
+"lat": 42.229667,
+"lon": 9.031333,
 "ville": "Corte",
 "population": 7819
 },
@@ -14072,10 +14072,10 @@
 "population": 351
 },
 {
-"code": "73280001",
-"nom": "ST-SORLIN D'ARVES",
-"lat": 45.224,
-"lon": 6.216333,
+"code": "73280402",
+"nom": "ST SORLIN D'ARVES",
+"lat": 45.217167,
+"lon": 6.2025,
 "ville": "Saint-Sorlin-d'Arves",
 "population": 347
 },
@@ -14640,12 +14640,28 @@
 "population": 146
 },
 {
+"code": "20341400",
+"nom": "MANICCIA-NIVOSE",
+"lat": 42.208333,
+"lon": 9.0485,
+"ville": "Guagno",
+"population": 145
+},
+{
 "code": "05032002",
 "nom": "CHAMPOLEON",
 "lat": 44.720167,
 "lon": 6.258833,
 "ville": "Champoléon",
 "population": 144
+},
+{
+"code": "73280001",
+"nom": "ST-SORLIN D'ARVES",
+"lat": 45.224,
+"lon": 6.216333,
+"ville": "Saint-Colomban-des-Villards",
+"population": 143
 },
 {
 "code": "20264002",
@@ -14710,6 +14726,14 @@
 "lon": 6.188333,
 "ville": "Saint-Christophe-en-Oisans",
 "population": 99
+},
+{
+"code": "65138402",
+"nom": "CAUTERETS_LYS",
+"lat": 42.879667,
+"lon": -0.158167,
+"ville": "Estaing",
+"population": 95
 },
 {
 "code": "07144001",
