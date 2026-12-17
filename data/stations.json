@@ -13072,6 +13072,14 @@
 "population": 707
 },
 {
+"code": "05119402",
+"nom": "RISOUL_NIVO",
+"lat": 44.616667,
+"lon": 6.644167,
+"ville": "Saint-André-d'Embrun",
+"population": 705
+},
+{
 "code": "06102001",
 "nom": "RIMPLAS_SAPC",
 "lat": 44.067167,
@@ -14946,6 +14954,12 @@
 "nom": "LES ROCHILLES-NIVOSE",
 "lat": 45.085,
 "lon": 6.469
+},
+{
+"code": "73306403",
+"nom": "Valloire",
+"lat": 45.160833,
+"lon": 6.4635
 },
 {
 "code": "74014004",
