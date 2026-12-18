@@ -10248,6 +10248,14 @@
 "population": 1765
 },
 {
+"code": "74014402",
+"nom": "LES CARROZ KEDEUSAZ",
+"lat": 46.027667,
+"lon": 6.665667,
+"ville": "Arâches-la-Frasse",
+"population": 1764
+},
+{
 "code": "10350001",
 "nom": "ST-MARDS",
 "lat": 48.169833,
@@ -14042,8 +14050,8 @@
 {
 "code": "04019404",
 "nom": "PRA LOUP_NIVO",
-"lat": 44.36,
-"lon": 6.584667,
+"lat": 44.361833,
+"lon": 6.585333,
 "ville": "Les Thuiles",
 "population": 361
 },
