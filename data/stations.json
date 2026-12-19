@@ -14050,8 +14050,8 @@
 {
 "code": "04019404",
 "nom": "PRA LOUP_NIVO",
-"lat": 44.361833,
-"lon": 6.585333,
+"lat": 44.361667,
+"lon": 6.588167,
 "ville": "Les Thuiles",
 "population": 361
 },
@@ -14812,6 +14812,12 @@
 "nom": "ISOLA_NIVO",
 "lat": 44.1895,
 "lon": 7.149
+},
+{
+"code": "06120400",
+"nom": "AURON_NIVO",
+"lat": 44.215333,
+"lon": 6.9135
 },
 {
 "code": "11202001",
