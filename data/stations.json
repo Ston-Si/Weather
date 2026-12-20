@@ -14096,14 +14096,6 @@
 "population": 347
 },
 {
-"code": "20314006",
-"nom": "SANTO PIETRO DI TENDA",
-"lat": 42.635833,
-"lon": 9.200667,
-"ville": "Santo-Pietro-di-Tenda",
-"population": 341
-},
-{
 "code": "30297001",
 "nom": "ST SAUVEUR CAMPRIEU",
 "lat": 44.119333,
@@ -15016,6 +15008,12 @@
 "nom": "LA FLEGERE",
 "lat": 45.9625,
 "lon": 6.889167
+},
+{
+"code": "74056418",
+"nom": "LE TOUR BALME",
+"lat": 46.020833,
+"lon": 6.970833
 },
 {
 "code": "74063405",
