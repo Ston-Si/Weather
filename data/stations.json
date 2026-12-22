@@ -10024,6 +10024,14 @@
 "population": 1837
 },
 {
+"code": "74136403",
+"nom": "GRAND-BORNAND",
+"lat": 45.958167,
+"lon": 6.456167,
+"ville": "Glières-Val-de-Borne",
+"population": 1824
+},
+{
 "code": "58264001",
 "nom": "ST PIERRE LE MOUTIER",
 "lat": 46.798833,
@@ -11960,10 +11968,10 @@
 "population": 1092
 },
 {
-"code": "38504002",
-"nom": "PIPAY_SAPC",
-"lat": 45.265333,
-"lon": 6.016,
+"code": "38002408",
+"nom": "PRAPOUTEL",
+"lat": 45.253833,
+"lon": 6.016333,
 "ville": "Les Adrets",
 "population": 1079
 },
@@ -13416,14 +13424,6 @@
 "population": 557
 },
 {
-"code": "38005402",
-"nom": "AIGLETON-NIVOSE",
-"lat": 45.231,
-"lon": 6.038167,
-"ville": "Sainte-Agnès",
-"population": 548
-},
-{
 "code": "04134002",
 "nom": "LA MOTTE DU CAIRE",
 "lat": 44.326667,
@@ -13744,6 +13744,14 @@
 "population": 460
 },
 {
+"code": "38504002",
+"nom": "PIPAY_SAPC",
+"lat": 45.265333,
+"lon": 6.016,
+"ville": "Le Haut-Bréda",
+"population": 456
+},
+{
 "code": "20040001",
 "nom": "BOCOGNANO-GARE",
 "lat": 42.080167,
@@ -13869,6 +13877,14 @@
 "lat": 44.765667,
 "lon": 6.9845,
 "ville": "Abriès-Ristolas",
+"population": 374
+},
+{
+"code": "38548400",
+"nom": "Villard cote 2000",
+"lat": 45.024333,
+"lon": 5.567667,
+"ville": "Corrençon-en-Vercors",
 "population": 374
 },
 {
@@ -14612,6 +14628,12 @@
 "nom": "BOCOGNANO",
 "lat": 42.104167,
 "lon": 9.103333
+},
+{
+"code": "38005402",
+"nom": "AIGLETON-NIVOSE",
+"lat": 45.231,
+"lon": 6.038167
 },
 {
 "code": "38375402",
