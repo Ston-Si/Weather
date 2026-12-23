@@ -6736,10 +6736,10 @@
 "population": 3976
 },
 {
-"code": "38504001",
-"nom": "THEYS",
-"lat": 45.302333,
-"lon": 5.995667,
+"code": "38006400",
+"nom": "Le Collet d Allevard",
+"lat": 45.3895,
+"lon": 6.123833,
 "ville": "Allevard",
 "population": 3971
 },
@@ -7390,6 +7390,14 @@
 "lon": -0.381833,
 "ville": "Val-de-Cognac",
 "population": 3471
+},
+{
+"code": "38504001",
+"nom": "THEYS",
+"lat": 45.302333,
+"lon": 5.995667,
+"ville": "Crêts en Belledonne",
+"population": 3470
 },
 {
 "code": "60518001",
@@ -10440,6 +10448,14 @@
 "population": 1625
 },
 {
+"code": "74080404",
+"nom": "LA CLUSAZ",
+"lat": 45.900833,
+"lon": 6.4855,
+"ville": "La Clusaz",
+"population": 1623
+},
+{
 "code": "32245001",
 "nom": "MAUMUSSON",
 "lat": 43.604333,
@@ -12200,6 +12216,14 @@
 "population": 998
 },
 {
+"code": "38264400",
+"nom": "L Alpe du Grand Serre",
+"lat": 45.020833,
+"lon": 5.8625,
+"ville": "Séchilienne",
+"population": 993
+},
+{
 "code": "68190001",
 "nom": "LUCELLE_SAPC",
 "lat": 47.438333,
@@ -12688,6 +12712,14 @@
 "population": 818
 },
 {
+"code": "66098400",
+"nom": "CAPCIR NORDIQUE",
+"lat": 42.534667,
+"lon": 2.143,
+"ville": "Bolquère",
+"population": 816
+},
+{
 "code": "15060002",
 "nom": "DEUX-VERGES",
 "lat": 44.8015,
@@ -12718,14 +12750,6 @@
 "lon": 6.505833,
 "ville": "Waldwisse",
 "population": 804
-},
-{
-"code": "73132003",
-"nom": "COL-DES-SAISIES",
-"lat": 45.755,
-"lon": 6.535333,
-"ville": "Flumet",
-"population": 799
 },
 {
 "code": "21561003",
@@ -12910,6 +12934,14 @@
 "lon": 3.633833,
 "ville": "Grandrieu",
 "population": 736
+},
+{
+"code": "73132003",
+"nom": "COL-DES-SAISIES",
+"lat": 45.755,
+"lon": 6.535333,
+"ville": "Hauteluce",
+"population": 734
 },
 {
 "code": "52084002",
@@ -13648,6 +13680,14 @@
 "population": 506
 },
 {
+"code": "73132400",
+"nom": "Les Saisies",
+"lat": 45.758333,
+"lon": 6.528833,
+"ville": "Saint-Nicolas-la-Chapelle",
+"population": 502
+},
+{
 "code": "48148004",
 "nom": "ST-ETIENNE-VALLEE-FRANCAISE",
 "lat": 44.165833,
@@ -13749,6 +13789,14 @@
 "lat": 45.265333,
 "lon": 6.016,
 "ville": "Le Haut-Bréda",
+"population": 456
+},
+{
+"code": "73004400",
+"nom": "Les Aillons (Margeriaz)",
+"lat": 45.642167,
+"lon": 6.061167,
+"ville": "Thoiry",
 "population": 456
 },
 {
@@ -14494,6 +14542,14 @@
 "lon": 6.0975,
 "ville": "Besse",
 "population": 154
+},
+{
+"code": "65099400",
+"nom": "Val Louron",
+"lat": 42.791167,
+"lon": 0.388,
+"ville": "Azet",
+"population": 148
 },
 {
 "code": "20341400",
