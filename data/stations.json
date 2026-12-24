@@ -9592,10 +9592,10 @@
 "population": 2077
 },
 {
-"code": "31042012",
-"nom": "LUCHON",
-"lat": 42.8015,
-"lon": 0.600167,
+"code": "31042400",
+"nom": "Superbagneres",
+"lat": 42.7705,
+"lon": 0.576333,
 "ville": "Bagnères-de-Luchon",
 "population": 2076
 },
@@ -10358,6 +10358,14 @@
 "lon": -0.064333,
 "ville": "Pamproux",
 "population": 1686
+},
+{
+"code": "05139405",
+"nom": "SUPER DEVOLUY_NIVO",
+"lat": 44.6655,
+"lon": 5.906667,
+"ville": "La Roche-des-Arnauds",
+"population": 1685
 },
 {
 "code": "61124001",
@@ -13456,6 +13464,14 @@
 "population": 557
 },
 {
+"code": "31042012",
+"nom": "LUCHON",
+"lat": 42.8015,
+"lon": 0.600167,
+"ville": "Saint-Mamet",
+"population": 548
+},
+{
 "code": "04134002",
 "nom": "LA MOTTE DU CAIRE",
 "lat": 44.326667,
@@ -14024,10 +14040,10 @@
 "population": 357
 },
 {
-"code": "38186001",
-"nom": "GRESSE",
-"lat": 44.899833,
-"lon": 5.565667,
+"code": "38186400",
+"nom": "Gresse en Vercors",
+"lat": 44.893167,
+"lon": 5.547167,
 "ville": "Gresse-en-Vercors",
 "population": 351
 },
@@ -14174,6 +14190,14 @@
 "lon": 6.4645,
 "ville": "Saint-Martin-d'Arc",
 "population": 298
+},
+{
+"code": "38186001",
+"nom": "GRESSE",
+"lat": 44.899833,
+"lon": 5.565667,
+"ville": "Saint-Paul-lès-Monestier",
+"population": 288
 },
 {
 "code": "73047401",
@@ -14512,6 +14536,14 @@
 "population": 167
 },
 {
+"code": "66147402",
+"nom": "PORTE-PUYMORENS",
+"lat": 42.551667,
+"lon": 1.789,
+"ville": "Mérens-les-Vals",
+"population": 166
+},
+{
 "code": "11260002",
 "nom": "MOUTHOUMET",
 "lat": 42.9595,
@@ -14550,6 +14582,14 @@
 "lon": 0.388,
 "ville": "Azet",
 "population": 148
+},
+{
+"code": "31221400",
+"nom": "Les Agudes",
+"lat": 42.786833,
+"lon": 0.477667,
+"ville": "Garin",
+"population": 146
 },
 {
 "code": "20341400",
@@ -14638,6 +14678,12 @@
 "lon": 6.561667
 },
 {
+"code": "05063410",
+"nom": "LA GRAVE 3200 M",
+"lat": 45.006,
+"lon": 6.253
+},
+{
 "code": "05077402",
 "nom": "COL AGNEL-NIVOSE",
 "lat": 44.688667,
@@ -14660,6 +14706,12 @@
 "nom": "ISOLA_NIVO",
 "lat": 44.1895,
 "lon": 7.149
+},
+{
+"code": "06094400",
+"nom": "VALBERG_NIVO",
+"lat": 44.087,
+"lon": 6.941333
 },
 {
 "code": "06120400",
