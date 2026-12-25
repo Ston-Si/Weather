@@ -4224,10 +4224,10 @@
 "population": 7545
 },
 {
-"code": "73013002",
-"nom": "ALBIEZ-MONTROND",
-"lat": 45.210667,
-"lon": 6.336333,
+"code": "73173400",
+"nom": "Les Karellis",
+"lat": 45.227667,
+"lon": 6.404,
 "ville": "Saint-Jean-de-Maurienne",
 "population": 7524
 },
@@ -7352,10 +7352,10 @@
 "population": 3498
 },
 {
-"code": "74258002",
-"nom": "SAMOENS",
-"lat": 46.086667,
-"lon": 6.726667,
+"code": "74134400",
+"nom": "Les Gets",
+"lat": 46.165833,
+"lon": 6.659167,
 "ville": "Taninges",
 "population": 3491
 },
@@ -9312,6 +9312,14 @@
 "population": 2204
 },
 {
+"code": "74258002",
+"nom": "SAMOENS",
+"lat": 46.086667,
+"lon": 6.726667,
+"ville": "Samoëns",
+"population": 2203
+},
+{
 "code": "72255001",
 "nom": "ROUESSE-VASSE",
 "lat": 48.139333,
@@ -10848,14 +10856,6 @@
 "population": 1494
 },
 {
-"code": "74286001",
-"nom": "VACHERESSE",
-"lat": 46.316333,
-"lon": 6.669833,
-"ville": "Saint-Jean-d'Aulps",
-"population": 1492
-},
-{
 "code": "43071001",
 "nom": "CHOMELIX",
 "lat": 45.2575,
@@ -10909,6 +10909,14 @@
 "lat": 43.849167,
 "lon": 6.508,
 "ville": "Castellane",
+"population": 1472
+},
+{
+"code": "74286001",
+"nom": "VACHERESSE",
+"lat": 46.316333,
+"lon": 6.669833,
+"ville": "Bernex",
 "population": 1472
 },
 {
@@ -11934,6 +11942,14 @@
 "lon": 6.209833,
 "ville": "Saint-Jean-Saint-Nicolas",
 "population": 1110
+},
+{
+"code": "74085406",
+"nom": "LES CONTAMINES MONTJOIE",
+"lat": 45.791833,
+"lon": 6.699833,
+"ville": "Les Contamines-Montjoie",
+"population": 1109
 },
 {
 "code": "34107006",
@@ -14046,6 +14062,14 @@
 "lon": 5.547167,
 "ville": "Gresse-en-Vercors",
 "population": 351
+},
+{
+"code": "73013002",
+"nom": "ALBIEZ-MONTROND",
+"lat": 45.210667,
+"lon": 6.336333,
+"ville": "Albiez-Montrond",
+"population": 350
 },
 {
 "code": "73280402",
