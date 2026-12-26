@@ -13488,10 +13488,10 @@
 "population": 548
 },
 {
-"code": "04134002",
-"nom": "LA MOTTE DU CAIRE",
-"lat": 44.326667,
-"lon": 6.0305,
+"code": "04023001",
+"nom": "BAYONS",
+"lat": 44.342667,
+"lon": 6.178667,
 "ville": "La Motte-du-Caire",
 "population": 546
 },
@@ -14488,14 +14488,6 @@
 "population": 200
 },
 {
-"code": "04023001",
-"nom": "BAYONS",
-"lat": 44.342667,
-"lon": 6.178667,
-"ville": "Bayons",
-"population": 199
-},
-{
 "code": "20007402",
 "nom": "SPONDE-NIVOSE",
 "lat": 42.324333,
@@ -14582,6 +14574,14 @@
 "lon": -0.066,
 "ville": "Sazos",
 "population": 159
+},
+{
+"code": "09023400",
+"nom": "Ascou Pailheres",
+"lat": 42.730333,
+"lon": 1.954,
+"ville": "Orlu",
+"population": 157
 },
 {
 "code": "04096002",
@@ -14796,6 +14796,12 @@
 "nom": "IRATY ORGAMBIDE",
 "lat": 43.0335,
 "lon": -1.033833
+},
+{
+"code": "65188400",
+"nom": "GAVARNIE_ESPECIERES",
+"lat": 42.729167,
+"lon": -0.031167
 },
 {
 "code": "73040400",
