@@ -7712,10 +7712,10 @@
 "population": 3151
 },
 {
-"code": "05004001",
-"nom": "ANCELLE",
-"lat": 44.6245,
-"lon": 6.209833,
+"code": "05114402",
+"nom": "REALLON _NIVO",
+"lat": 44.579333,
+"lon": 6.352333,
 "ville": "Chorges",
 "population": 3146
 },
@@ -8638,6 +8638,14 @@
 "lon": 1.673333,
 "ville": "La Queue-les-Yvelines",
 "population": 2629
+},
+{
+"code": "05004001",
+"nom": "ANCELLE",
+"lat": 44.6245,
+"lon": 6.209833,
+"ville": "La Bâtie-Neuve",
+"population": 2628
 },
 {
 "code": "67165006",
@@ -13368,6 +13376,14 @@
 "population": 608
 },
 {
+"code": "09029400",
+"nom": "Guzet",
+"lat": 42.778833,
+"lon": 1.300833,
+"ville": "Ercé",
+"population": 602
+},
+{
 "code": "52348003",
 "nom": "NEUILLY-L'EVEQUE_SAPC",
 "lat": 47.918,
@@ -13454,14 +13470,6 @@
 "lon": -0.611,
 "ville": "Bedous",
 "population": 568
-},
-{
-"code": "09024004",
-"nom": "ASTON",
-"lat": 42.724167,
-"lon": 1.691,
-"ville": "Auzat",
-"population": 561
 },
 {
 "code": "47093002",
@@ -13646,6 +13654,14 @@
 "lon": 4.775833,
 "ville": "Somme-Suippe",
 "population": 513
+},
+{
+"code": "09024004",
+"nom": "ASTON",
+"lat": 42.724167,
+"lon": 1.691,
+"ville": "Luzenac",
+"population": 512
 },
 {
 "code": "12077002",
