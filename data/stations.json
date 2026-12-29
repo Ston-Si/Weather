@@ -4216,10 +4216,10 @@
 "population": 7566
 },
 {
-"code": "74135001",
-"nom": "GIEZ",
-"lat": 45.762667,
-"lon": 6.255333,
+"code": "74045001",
+"nom": "LE BOUCHET_SAPC",
+"lat": 45.7995,
+"lon": 6.367667,
 "ville": "Faverges-Seythenex",
 "population": 7545
 },
@@ -4536,14 +4536,6 @@
 "population": 6803
 },
 {
-"code": "74105002",
-"nom": "DOUVAINE SA",
-"lat": 46.302333,
-"lon": 6.318333,
-"ville": "Douvaine",
-"population": 6796
-},
-{
 "code": "17268002",
 "nom": "NUAILLE SUR BOUTONNE",
 "lat": 46.019833,
@@ -4598,14 +4590,6 @@
 "lon": -0.598333,
 "ville": "Chalonnes-sur-Loire",
 "population": 6659
-},
-{
-"code": "74045001",
-"nom": "LE BOUCHET_SAPC",
-"lat": 45.7995,
-"lon": 6.367667,
-"ville": "Thônes",
-"population": 6654
 },
 {
 "code": "14578001",
@@ -11688,10 +11672,10 @@
 "population": 1191
 },
 {
-"code": "64320003",
-"nom": "LARUNS-HOURAT",
-"lat": 42.983667,
-"lon": -0.428667,
+"code": "64320404",
+"nom": "Gourette",
+"lat": 42.950333,
+"lon": -0.331667,
 "ville": "Laruns",
 "population": 1177
 },
@@ -11766,6 +11750,14 @@
 "lon": 4.480333,
 "ville": "Matour",
 "population": 1161
+},
+{
+"code": "66188402",
+"nom": "CAMBRE AZE",
+"lat": 42.472667,
+"lon": 2.117833,
+"ville": "Saillagouse",
+"population": 1155
 },
 {
 "code": "89365001",
@@ -12672,10 +12664,10 @@
 "population": 838
 },
 {
-"code": "65388001",
-"nom": "ST LARY SOUL",
-"lat": 42.813833,
-"lon": 0.317667,
+"code": "65388406",
+"nom": "ST LARY LITA",
+"lat": 42.8165,
+"lon": 0.254667,
 "ville": "Saint-Lary-Soulan",
 "population": 837
 },
@@ -13104,14 +13096,6 @@
 "population": 694
 },
 {
-"code": "65138402",
-"nom": "CAUTERETS_LYS",
-"lat": 42.879667,
-"lon": -0.158167,
-"ville": "Arrens-Marsous",
-"population": 694
-},
-{
 "code": "55123002",
 "nom": "CONDE_SAPC",
 "lat": 48.867167,
@@ -13470,6 +13454,14 @@
 "lon": 8.979167,
 "ville": "Petreto-Bicchisano",
 "population": 572
+},
+{
+"code": "73139401",
+"nom": "ALLANT-NIVOSE",
+"lat": 45.663833,
+"lon": 6.211833,
+"ville": "Giez",
+"population": 570
 },
 {
 "code": "64006001",
@@ -13896,6 +13888,14 @@
 "population": 442
 },
 {
+"code": "64320003",
+"nom": "LARUNS-HOURAT",
+"lat": 42.983667,
+"lon": -0.428667,
+"ville": "Izeste",
+"population": 442
+},
+{
 "code": "06163007",
 "nom": "TENDE_SAPC",
 "lat": 44.043167,
@@ -14008,10 +14008,10 @@
 "population": 372
 },
 {
-"code": "05038001",
-"nom": "CHATEAU-VILLE-VIEILLE",
-"lat": 44.759333,
-"lon": 6.809,
+"code": "05001400",
+"nom": "ABRIES_NIVO",
+"lat": 44.792833,
+"lon": 6.947,
 "ville": "Aiguilles",
 "population": 369
 },
@@ -14200,6 +14200,14 @@
 "population": 315
 },
 {
+"code": "65388001",
+"nom": "ST LARY SOUL",
+"lat": 42.813833,
+"lon": 0.317667,
+"ville": "Cadéac",
+"population": 309
+},
+{
 "code": "07032002",
 "nom": "BERZEME RAD",
 "lat": 44.6285,
@@ -14230,6 +14238,14 @@
 "lon": 6.361667,
 "ville": "Villar-d'Arêne",
 "population": 300
+},
+{
+"code": "05038001",
+"nom": "CHATEAU-VILLE-VIEILLE",
+"lat": 44.759333,
+"lon": 6.809,
+"ville": "Château-Ville-Vieille",
+"population": 298
 },
 {
 "code": "73261003",
@@ -14358,14 +14374,6 @@
 "lon": 6.675167,
 "ville": "Notre-Dame-du-Pré",
 "population": 258
-},
-{
-"code": "73139401",
-"nom": "ALLANT-NIVOSE",
-"lat": 45.663833,
-"lon": 6.211833,
-"ville": "Jarsy",
-"population": 255
 },
 {
 "code": "11015001",
@@ -14710,6 +14718,14 @@
 "lon": 6.188333,
 "ville": "Saint-Christophe-en-Oisans",
 "population": 99
+},
+{
+"code": "65138402",
+"nom": "CAUTERETS_LYS",
+"lat": 42.879667,
+"lon": -0.158167,
+"ville": "Estaing",
+"population": 95
 },
 {
 "code": "65295400",
