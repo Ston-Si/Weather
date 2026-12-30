@@ -12248,6 +12248,14 @@
 "population": 998
 },
 {
+"code": "73123402",
+"nom": "LA GIETTAZ",
+"lat": 45.878333,
+"lon": 6.525833,
+"ville": "Cordon",
+"population": 998
+},
+{
 "code": "38264400",
 "nom": "L Alpe du Grand Serre",
 "lat": 45.020833,
@@ -13728,14 +13736,6 @@
 "population": 506
 },
 {
-"code": "73132400",
-"nom": "Les Saisies",
-"lat": 45.758333,
-"lon": 6.528833,
-"ville": "Saint-Nicolas-la-Chapelle",
-"population": 502
-},
-{
 "code": "48148004",
 "nom": "ST-ETIENNE-VALLEE-FRANCAISE",
 "lat": 44.165833,
@@ -13800,6 +13800,14 @@
 "population": 475
 },
 {
+"code": "31085400",
+"nom": "Boutx le Mourtis",
+"lat": 42.911833,
+"lon": 0.768167,
+"ville": "Marignac",
+"population": 474
+},
+{
 "code": "20108002",
 "nom": "EVISA-ONF",
 "lat": 42.263333,
@@ -13814,6 +13822,14 @@
 "lon": 4.2075,
 "ville": "Sommesous",
 "population": 467
+},
+{
+"code": "73132400",
+"nom": "Les Saisies",
+"lat": 45.758333,
+"lon": 6.528833,
+"ville": "Notre-Dame-de-Bellecombe",
+"population": 463
 },
 {
 "code": "05027001",
@@ -14384,14 +14400,6 @@
 "population": 250
 },
 {
-"code": "09027001",
-"nom": "AUGIREIN",
-"lat": 42.930167,
-"lon": 0.92,
-"ville": "Boutx",
-"population": 249
-},
-{
 "code": "07075001",
 "nom": "CROS GEORAND",
 "lat": 44.780167,
@@ -14526,6 +14534,14 @@
 "lon": 8.881667,
 "ville": "Albertacce",
 "population": 196
+},
+{
+"code": "09027001",
+"nom": "AUGIREIN",
+"lat": 42.930167,
+"lon": 0.92,
+"ville": "Argein",
+"population": 195
 },
 {
 "code": "64342001",
@@ -14950,6 +14966,12 @@
 "nom": "AIGUILLES ROUGES-NIVOSE",
 "lat": 45.986333,
 "lon": 6.896833
+},
+{
+"code": "74056416",
+"nom": "Lognan",
+"lat": 45.968333,
+"lon": 6.942833
 },
 {
 "code": "74056417",
