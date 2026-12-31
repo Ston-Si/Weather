@@ -4072,10 +4072,10 @@
 "population": 7850
 },
 {
-"code": "20096009",
-"nom": "RESTONICA_SAPC",
-"lat": 42.229667,
-"lon": 9.031333,
+"code": "20341400",
+"nom": "MANICCIA-NIVOSE",
+"lat": 42.208333,
+"lon": 9.0485,
 "ville": "Corte",
 "population": 7819
 },
@@ -8104,14 +8104,6 @@
 "population": 2915
 },
 {
-"code": "42011001",
-"nom": "BALBIGNY",
-"lat": 45.820167,
-"lon": 4.192,
-"ville": "Balbigny",
-"population": 2911
-},
-{
 "code": "42165003",
 "nom": "PANISSIERES",
 "lat": 45.804333,
@@ -8160,10 +8152,10 @@
 "population": 2890
 },
 {
-"code": "42023004",
-"nom": "BOURG-ARGENTAL",
-"lat": 45.298667,
-"lon": 4.5735,
+"code": "42287001",
+"nom": "ST SAUVEUR EN R",
+"lat": 45.2685,
+"lon": 4.503667,
 "ville": "Bourg-Argental",
 "population": 2886
 },
@@ -11656,14 +11648,6 @@
 "population": 1195
 },
 {
-"code": "42287001",
-"nom": "ST SAUVEUR EN R",
-"lat": 45.2685,
-"lon": 4.503667,
-"ville": "Riotord",
-"population": 1195
-},
-{
 "code": "38472403",
 "nom": "COL DE PORTE-NIVOSE",
 "lat": 45.295,
@@ -12752,10 +12736,10 @@
 "population": 818
 },
 {
-"code": "66098400",
-"nom": "CAPCIR NORDIQUE",
-"lat": 42.534667,
-"lon": 2.143,
+"code": "66004401",
+"nom": "Les Angles",
+"lat": 42.571667,
+"lon": 2.051667,
 "ville": "Bolquère",
 "population": 816
 },
@@ -13400,14 +13384,6 @@
 "population": 599
 },
 {
-"code": "66082004",
-"nom": "FORMIGUERES",
-"lat": 42.616,
-"lon": 2.111333,
-"ville": "Les Angles",
-"population": 597
-},
-{
 "code": "38103002",
 "nom": "CHICHILIANNE_SAPC",
 "lat": 44.810333,
@@ -13734,6 +13710,14 @@
 "lon": 3.1775,
 "ville": "Sépeaux-Saint Romain",
 "population": 506
+},
+{
+"code": "66082004",
+"nom": "FORMIGUERES",
+"lat": 42.616,
+"lon": 2.111333,
+"ville": "Formiguères",
+"population": 494
 },
 {
 "code": "48148004",
@@ -14118,6 +14102,14 @@
 "lon": 6.2025,
 "ville": "Saint-Sorlin-d'Arves",
 "population": 347
+},
+{
+"code": "20314006",
+"nom": "SANTO PIETRO DI TENDA",
+"lat": 42.635833,
+"lon": 9.200667,
+"ville": "Santo-Pietro-di-Tenda",
+"population": 341
 },
 {
 "code": "30297001",
@@ -14648,6 +14640,14 @@
 "population": 154
 },
 {
+"code": "66098400",
+"nom": "CAPCIR NORDIQUE",
+"lat": 42.534667,
+"lon": 2.143,
+"ville": "Mont-Louis",
+"population": 153
+},
+{
 "code": "65099400",
 "nom": "Val Louron",
 "lat": 42.791167,
@@ -14662,14 +14662,6 @@
 "lon": 0.477667,
 "ville": "Garin",
 "population": 146
-},
-{
-"code": "20341400",
-"nom": "MANICCIA-NIVOSE",
-"lat": 42.208333,
-"lon": 9.0485,
-"ville": "Guagno",
-"population": 145
 },
 {
 "code": "73280001",
